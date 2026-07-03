@@ -1,0 +1,132 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Grand Horizon | Luxury Hotel & Spa</title>
+   <link rel="stylesheet" href="style.css">
+      
+ 
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo">HORIZON<span>.</span></div>
+        
+        <!-- PURE CSS INTERACTION: Invisible Checkbox and Label -->
+        <input type="checkbox" id="menu-checkbox">
+        <label for="menu-checkbox" class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <!-- Navigation -->
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <p>Welcome to Paradise</p>
+        <h1>The Luxury Experience</h1>
+        <a href="#rooms" class="btn">Explore Suites</a>
+    </section>
+
+    <!-- Responsive Fluid Booking Bar -->
+    <div class="booking-bar">
+        <div class="input-group">
+            <label for="checkin">Check-In</label>
+            <input type="date" id="checkin">
+        </div>
+        <div class="input-group">
+            <label for="checkout">Check-Out</label>
+            <input type="date" id="checkout">
+        </div>
+        <div class="input-group">
+            <label for="guests">Guests</label>
+            <select id="guests">
+                <option>1 Guest</option>
+                <option selected>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4+ Guests</option>
+            </select>
+        </div>
+        <button class="btn">Book Now</button>
+    </div>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2 class="section-title">A Sanctuary for the Senses</h2>
+        <p>Nestled overlooking pristine coastlines, The Grand Horizon blends timeless elegance with modern luxury. Every detail is meticulously crafted to offer an unforgettable sanctuary.</p>
+    </section>
+
+    <!-- Rooms Section -->
+    <section class="rooms" id="rooms">
+        <h2 class="section-title">Our Luxury Suites</h2>
+        <div class="room-grid">
+            
+            <div class="room-card">
+                <div class="room-img">
+                    <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=600&q=80" alt="Deluxe Room">
+                </div>
+                <div class="room-info">
+                    <h3>Deluxe Ocean Suite</h3>
+                    <p class="room-price">From $350 / Night</p>
+                    <p>Enjoy spectacular panoramic ocean views from your private balcony, featuring a king-size bed and marble bath.</p>
+                </div>
+            </div>
+
+            <div class="room-card">
+                <div class="room-img">
+                    <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=600&q=80" alt="Premium Room">
+                </div>
+                <div class="room-info">
+                    <h3>Grand Penthouse</h3>
+                    <p class="room-price">From $750 / Night</p>
+                    <p>The ultimate height of luxury. Includes a private infinity plunge pool and dedicated butler service.</p>
+                </div>
+            </div>
+
+            <div class="room-card">
+                <div class="room-img">
+                    <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=600&q=80" alt="Executive Room">
+                </div>
+                <div class="room-info">
+                    <h3>Wellness Sanctuary Villa</h3>
+                    <p class="room-price">From $520 / Night</p>
+                    <p>Immerse yourself in tranquility with an integrated indoor garden and premium spa amenities.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>The Grand Horizon</h3>
+                <p>Experience true sophistication. Our doors are open to provide you with moments that last a lifetime.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: reservations@grandhorizon.com</p>
+                <p>Phone: +1 (555) 019-2834</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Grand Horizon Hotel. All Rights Reserved.</p>
+        </div>
+    </footer>
+<script src="index.js"></script>
+</body>
+</html>
